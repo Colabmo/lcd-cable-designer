@@ -1,6 +1,6 @@
 # ConnectorCanvas™ · LCD cable designer
 
-[Open ConnectorCanvas](https://connectorcanvas.fpd.dev/) · [Start the guided practice cable](https://connectorcanvas.fpd.dev/?tour=1) · [FPD.DEV display engineering](https://www.fpd.dev/)
+[Open ConnectorCanvas](https://connectorcanvas.fpd.dev/) · [Start the guided practice cable](https://connectorcanvas.fpd.dev/?tour=1) · [FPD.DEV display engineering](https://www.fpd.dev/?utm_source=github&utm_medium=referral&utm_campaign=github_connectorcanvas&utm_content=readme_home)
 
 A drawing can look correct even when the connector view is reversed. This exercise uses a six-wire sample to show which details should change when you rotate a housing in the preview and lengthen the cable.
 
@@ -26,4 +26,4 @@ The change adds **24 inches of wire** across the six conductors. That total is u
 - **Signal pairs** · Keep each LVDS pair together and check positive and negative polarity at both ends. Match by signal name even when the connector pin numbers differ.
 - **Documentation** · Compare the wire CSV, BOM and drawing. Check the housing and contact part numbers, conductor gauge, cut lengths and end-to-end continuity against the intended design.
 
-The tour uses a training sample. Verify actual equipment pinouts before building a harness. For a project review, [contact FPD.DEV](https://www.fpd.dev/contactus) with the connector part numbers and desired cable length. Keep proprietary drawings out of public issues.
+The tour uses a training sample. Verify actual equipment pinouts before building a harness. For a project review, [contact FPD.DEV](https://www.fpd.dev/contactus?utm_source=github&utm_medium=referral&utm_campaign=github_connectorcanvas&utm_content=readme_contact) with the connector part numbers and desired cable length. Keep proprietary drawings out of public issues.
